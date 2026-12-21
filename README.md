@@ -22,6 +22,7 @@ On Windows, activate the environment with:
 ```powershell
 .venv\Scripts\activate
 ```
+## Demo avalable on https://tsmp60.github.io/Wordle/
 
 ## Controls
 
