@@ -55,7 +55,7 @@ Open the local address shown in the terminal. The first browser launch can take 
 2. Open **Settings → Actions → General**. Under **Workflow permissions**, allow read and write access to the repository.
 3. Push the project. The workflow in `.github/workflows/pygbag.yml` builds the game and publishes `build/web` to the `gh-pages` branch.
 4. Open **Settings → Pages** and choose **Deploy from a branch**. Select `gh-pages` and the root folder.
-5. Wait for the Pages deployment to finish. Your game will be available at `https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/`.
+5. Wait for the Pages deployment to finish. Your game will be available to play.
 
 You can also run the workflow manually from the **Actions** tab.
 
@@ -67,15 +67,8 @@ python -m unittest discover -s tests
 
 ## Project files
 
-```text
-wordle-voyage/
-├── .github/workflows/pygbag.yml
-├── tests/test_wordle.py
-├── main.py
-├── wordle.py
-├── words.py
-├── requirements.txt
-└── README.md
-```
-
 The word bank is kept in `words.py`. Add five-letter words to `ANSWER_WORDS` to make them possible answers, or to `EXTRA_GUESSES` to allow them as guesses only.
+
+## AI Usage
+
+The project uses AI for some helps.
